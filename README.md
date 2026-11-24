@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch renovate/redis-28.x at Matthias Lohr / paperless-ngx Helm Chart](https://gitlab.com/MatthiasLohr/paperless-ngx-helm-chart/-/commit/e712f7baa2286074020181495ebcb24d4b7a0cf5)
-- [Matthias Lohr pushed new project tag v1.79.0 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/v1.79.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/fd6b466173750d8ab145a7bf7e6b7904c66a6e6c)
 - [Matthias Lohr deleted project branch renovate/nginx-1.x at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/commits/renovate/nginx-1.x)
-- [Matthias Lohr accepted merge request !4: Update nginx Docker tag to v1.31.9 at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/merge_requests/4)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/compare/a3b91372de214f5a68238f84739dc65e646a22a3...767a0d8fa58acd378a6c48295a229695adf652f2)
+- [Matthias Lohr accepted merge request !5: Update nginx Docker tag to v1.31.10 at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/merge_requests/5)
+- [Matthias Lohr deleted project branch renovate/nginx-1.x at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/renovate/nginx-1.x)
+- [Matthias Lohr accepted merge request !47: Update nginx Docker tag to v1.31.10 at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/merge_requests/47)
 <!-- GITLAB:END -->
 
 <details>
