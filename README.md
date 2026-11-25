@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/nginx-1.x at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/commits/renovate/nginx-1.x)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/compare/a3b91372de214f5a68238f84739dc65e646a22a3...767a0d8fa58acd378a6c48295a229695adf652f2)
-- [Matthias Lohr accepted merge request !5: Update nginx Docker tag to v1.31.10 at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/merge_requests/5)
-- [Matthias Lohr deleted project branch renovate/nginx-1.x at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/renovate/nginx-1.x)
-- [Matthias Lohr accepted merge request !47: Update nginx Docker tag to v1.31.10 at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/merge_requests/47)
+- [Matthias Lohr closed issue #2: check load balanced setup at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/issues/2)
+- [Matthias Lohr commented on issue #2 at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/issues/2#note_4322675035)
+- [Matthias Lohr pushed new project tag v1.19.0 at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/v1.19.0)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commit/213acbc54328d2481f7826b0ea08281e66775bb2)
+- [Matthias Lohr deleted project branch feature/persistence-temp-dir at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/feature/persistence-temp-dir)
 <!-- GITLAB:END -->
 
 <details>
