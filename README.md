@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
+- [Matthias Lohr opened merge request !10: Update Helm release hcloud-csi to v2.24.3 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/10)
+- [Matthias Lohr pushed new project branch renovate/hcloud-csi-2.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/hcloud-csi-2.x)
+- [Matthias Lohr pushed new project tag v1.80.0 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/v1.80.0)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/4d90f4a7d8b5cd0968ceabe8a5090116fd97f4ac)
 - [Matthias Lohr closed issue #2: check load balanced setup at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/issues/2)
-- [Matthias Lohr commented on issue #2 at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/issues/2#note_4322675035)
-- [Matthias Lohr pushed new project tag v1.19.0 at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/v1.19.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commit/213acbc54328d2481f7826b0ea08281e66775bb2)
-- [Matthias Lohr deleted project branch feature/persistence-temp-dir at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/feature/persistence-temp-dir)
 <!-- GITLAB:END -->
 
 <details>
