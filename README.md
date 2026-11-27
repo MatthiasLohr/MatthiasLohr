@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr opened merge request !10: Update Helm release hcloud-csi to v2.24.3 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/10)
-- [Matthias Lohr pushed new project branch renovate/hcloud-csi-2.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/hcloud-csi-2.x)
-- [Matthias Lohr pushed new project tag v1.80.0 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/v1.80.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/4d90f4a7d8b5cd0968ceabe8a5090116fd97f4ac)
-- [Matthias Lohr closed issue #2: check load balanced setup at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/issues/2)
+- [Matthias Lohr pushed new project tag v1.2.1 at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commits/v1.2.1)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commit/8bfca8f407f7556b46c9a42ea0b340e81bafae57)
+- [Matthias Lohr pushed new project tag v1.2.0 at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commits/v1.2.0)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commit/94f75cc6953c6bb12be9a7310953d6b27db987c5)
+- [Matthias Lohr pushed new project tag v1.1.0 at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commits/v1.1.0)
 <!-- GITLAB:END -->
 
 <details>
