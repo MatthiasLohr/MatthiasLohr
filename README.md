@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed new project tag v1.2.1 at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commits/v1.2.1)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commit/8bfca8f407f7556b46c9a42ea0b340e81bafae57)
-- [Matthias Lohr pushed new project tag v1.2.0 at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commits/v1.2.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commit/94f75cc6953c6bb12be9a7310953d6b27db987c5)
-- [Matthias Lohr pushed new project tag v1.1.0 at Matthias Lohr / Ansible Collection Crypto](https://gitlab.com/MatthiasLohr/ansible-collection-crypto/-/commits/v1.1.0)
+- [Matthias Lohr pushed new project tag hw/v1.0 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/hw/v1.0)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/c7d60a7034fbc5ad954e8af8751e3a578844809c...902d4ad806e8ae2276961fed0d34c573d9704bf8)
+- [Matthias Lohr opened merge request !18: Update Gradle to v9.9.3 at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/merge_requests/18)
+- [Matthias Lohr pushed new project branch renovate/gradle-9.x at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/commits/renovate/gradle-9.x)
+- [Matthias Lohr opened merge request !6: Update dependency lxml to v6.2.0 at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/merge_requests/6)
 <!-- GITLAB:END -->
 
 <details>
