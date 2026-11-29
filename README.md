@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed new project tag hw/v1.0 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/hw/v1.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/c7d60a7034fbc5ad954e8af8751e3a578844809c...902d4ad806e8ae2276961fed0d34c573d9704bf8)
-- [Matthias Lohr opened merge request !18: Update Gradle to v9.9.3 at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/merge_requests/18)
-- [Matthias Lohr pushed new project branch renovate/gradle-9.x at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/commits/renovate/gradle-9.x)
-- [Matthias Lohr opened merge request !6: Update dependency lxml to v6.2.0 at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/merge_requests/6)
+- [Matthias Lohr deleted project branch renovate/python-3.x at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/renovate/python-3.x)
+- [Matthias Lohr accepted merge request !2: Update python Docker tag to v3.15 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/merge_requests/2)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/980affaad6eb2c840aa43fa167dadb7e24c3eb5e...66d9523296ae71ae9af66ef44759b6ae7ab8a05d)
+- [Matthias Lohr pushed to project branch renovate/python-3.x at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/62dfb5fa5c80b96aae5695dc1be1bd86a889107c...5d39963fb4ac17b8cc833479d0f3652fd8744154)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/980affaad6eb2c840aa43fa167dadb7e24c3eb5e)
 <!-- GITLAB:END -->
 
 <details>
