@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/python-3.x at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/renovate/python-3.x)
-- [Matthias Lohr accepted merge request !2: Update python Docker tag to v3.15 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/merge_requests/2)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/980affaad6eb2c840aa43fa167dadb7e24c3eb5e...66d9523296ae71ae9af66ef44759b6ae7ab8a05d)
-- [Matthias Lohr pushed to project branch renovate/python-3.x at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/62dfb5fa5c80b96aae5695dc1be1bd86a889107c...5d39963fb4ac17b8cc833479d0f3652fd8744154)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/980affaad6eb2c840aa43fa167dadb7e24c3eb5e)
+- [Matthias Lohr deleted project branch renovate/lxml-6.x at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/commits/renovate/lxml-6.x)
+- [Matthias Lohr accepted merge request !7: Update dependency lxml to v6.2.1 at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/merge_requests/7)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/compare/578dec56d2ba8349f8d711b63d2dfe427e87b151...00db615c72ca93e281723fe84127198389a2705a)
+- [Matthias Lohr opened merge request !7: Update dependency lxml to v6.2.1 at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/merge_requests/7)
+- [Matthias Lohr pushed new project branch renovate/lxml-6.x at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/commits/renovate/lxml-6.x)
 <!-- GITLAB:END -->
 
 <details>
