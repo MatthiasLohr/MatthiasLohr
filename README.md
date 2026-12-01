@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/lxml-6.x at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/commits/renovate/lxml-6.x)
-- [Matthias Lohr accepted merge request !7: Update dependency lxml to v6.2.1 at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/merge_requests/7)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/compare/578dec56d2ba8349f8d711b63d2dfe427e87b151...00db615c72ca93e281723fe84127198389a2705a)
-- [Matthias Lohr opened merge request !7: Update dependency lxml to v6.2.1 at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/merge_requests/7)
-- [Matthias Lohr pushed new project branch renovate/lxml-6.x at Matthias Lohr / HashTree Evaluation](https://gitlab.com/MatthiasLohr/hashtree-eval/-/commits/renovate/lxml-6.x)
+- [Matthias Lohr opened merge request !23: Replace gcr.io/kaniko-project/executor Docker tag with ghcr.io/osscontainertools/kaniko debug at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/merge_requests/23)
+- [Matthias Lohr pushed new project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
+- [Matthias Lohr opened merge request !4: Replace gcr.io/kaniko-project/executor Docker tag with ghcr.io/osscontainertools/kaniko debug at Matthias Lohr / Greed...](https://gitlab.com/MatthiasLohr/greedypod/-/merge_requests/4)
+- [Matthias Lohr pushed new project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / GreedyPod](https://gitlab.com/MatthiasLohr/greedypod/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
+- [Matthias Lohr pushed new project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / BFEBench](https://gitlab.com/MatthiasLohr/bfebench/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
 <!-- GITLAB:END -->
 
 <details>
