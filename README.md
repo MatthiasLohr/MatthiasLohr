@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr opened merge request !23: Replace gcr.io/kaniko-project/executor Docker tag with ghcr.io/osscontainertools/kaniko debug at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/merge_requests/23)
-- [Matthias Lohr pushed new project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
-- [Matthias Lohr opened merge request !4: Replace gcr.io/kaniko-project/executor Docker tag with ghcr.io/osscontainertools/kaniko debug at Matthias Lohr / Greed...](https://gitlab.com/MatthiasLohr/greedypod/-/merge_requests/4)
-- [Matthias Lohr pushed new project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / GreedyPod](https://gitlab.com/MatthiasLohr/greedypod/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
-- [Matthias Lohr pushed new project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / BFEBench](https://gitlab.com/MatthiasLohr/bfebench/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
+- [Matthias Lohr opened merge request !9: Update ghcr.io/osscontainertools/kaniko Docker tag to v1.29.2 at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/merge_requests/9)
+- [Matthias Lohr pushed new project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
+- [Matthias Lohr deleted project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/compare/df644e863c2ee0c2f9bf416e0a0c9d1fdf894c9f...e89a2ebcb1f2853b839fcd5cc789c1d8bd564c76)
+- [Matthias Lohr accepted merge request !23: Replace gcr.io/kaniko-project/executor Docker tag with ghcr.io/osscontainertools/kaniko debug at Matthias Lohr / BD...](https://gitlab.com/MatthiasLohr/bdtsim/-/merge_requests/23)
 <!-- GITLAB:END -->
 
 <details>
