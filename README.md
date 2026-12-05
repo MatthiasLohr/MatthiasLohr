@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/compare/8239a86b7b76634fd90364645d85949610dd1e96...da63727006defa83e76208752b1f3dede097436a)
-- [Matthias Lohr opened merge request !9: Update ghcr.io/osscontainertools/kaniko Docker tag to v1.29.2 at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/merge_requests/9)
-- [Matthias Lohr pushed new project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
-- [Matthias Lohr deleted project branch renovate/gcr.io-kaniko-project-executor-replacement at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/commits/renovate/gcr.io-kaniko-project-executor-replacement)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / BDTsim](https://gitlab.com/MatthiasLohr/bdtsim/-/compare/df644e863c2ee0c2f9bf416e0a0c9d1fdf894c9f...e89a2ebcb1f2853b839fcd5cc789c1d8bd564c76)
+- [Matthias Lohr opened merge request !4: Publish Zigbee OTA updates via GitLab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/merge_requests/4)
+- [Matthias Lohr pushed new project branch ota-from-gitlab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/ota-from-gitlab)
+- [Matthias Lohr pushed to project branch renovate/roundcube-roundcubemail-1.x at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/compare/36711678d979c239af8e210afc473e5a7f4fe2e2...49343410a3d4476b59480ae9c845dfef76038fad)
+- [Matthias Lohr opened merge request !11: Update Helm release hcloud-csi to v2.25.0 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/11)
+- [Matthias Lohr pushed new project branch renovate/hcloud-csi-2.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/hcloud-csi-2.x)
 <!-- GITLAB:END -->
 
 <details>
