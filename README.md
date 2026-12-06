@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr opened merge request !4: Publish Zigbee OTA updates via GitLab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/merge_requests/4)
-- [Matthias Lohr pushed new project branch ota-from-gitlab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/ota-from-gitlab)
-- [Matthias Lohr pushed to project branch renovate/roundcube-roundcubemail-1.x at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/compare/36711678d979c239af8e210afc473e5a7f4fe2e2...49343410a3d4476b59480ae9c845dfef76038fad)
-- [Matthias Lohr opened merge request !11: Update Helm release hcloud-csi to v2.25.0 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/11)
-- [Matthias Lohr pushed new project branch renovate/hcloud-csi-2.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/hcloud-csi-2.x)
+- [Matthias Lohr pushed to project branch renovate/redis-28.x at Matthias Lohr / paperless-ngx Helm Chart](https://gitlab.com/MatthiasLohr/paperless-ngx-helm-chart/-/commit/1fceb7ac4a8a9f55368ea2744499fa51604ab35a)
+- [Matthias Lohr pushed new project tag fw/v1.0.0 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.0.0)
+- [Matthias Lohr deleted project branch ota-from-gitlab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/ota-from-gitlab)
+- [Matthias Lohr accepted merge request !4: Publish Zigbee OTA updates via GitLab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/merge_requests/4)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/66d9523296ae71ae9af66ef44759b6ae7ab8a05d...4c759015e417d84b0d42552dee532b5f87ccf59f)
 <!-- GITLAB:END -->
 
 <details>
