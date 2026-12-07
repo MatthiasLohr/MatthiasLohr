@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch renovate/redis-28.x at Matthias Lohr / paperless-ngx Helm Chart](https://gitlab.com/MatthiasLohr/paperless-ngx-helm-chart/-/commit/1fceb7ac4a8a9f55368ea2744499fa51604ab35a)
-- [Matthias Lohr pushed new project tag fw/v1.0.0 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.0.0)
-- [Matthias Lohr deleted project branch ota-from-gitlab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/ota-from-gitlab)
-- [Matthias Lohr accepted merge request !4: Publish Zigbee OTA updates via GitLab at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/merge_requests/4)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/compare/66d9523296ae71ae9af66ef44759b6ae7ab8a05d...4c759015e417d84b0d42552dee532b5f87ccf59f)
+- [Matthias Lohr opened merge request !23: Update dependency semver to v3.2.1 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/merge_requests/23)
+- [Matthias Lohr pushed new project branch renovate/semver-3.x at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/renovate/semver-3.x)
+- [Matthias Lohr opened merge request !10: Update ghcr.io/osscontainertools/kaniko Docker tag to v1.29.3 at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/merge_requests/10)
+- [Matthias Lohr pushed new project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/3f50f186dbc45e0166dab68480a6584f2577cfc3)
 <!-- GITLAB:END -->
 
 <details>
