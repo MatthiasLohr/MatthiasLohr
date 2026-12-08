@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr opened merge request !23: Update dependency semver to v3.2.1 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/merge_requests/23)
-- [Matthias Lohr pushed new project branch renovate/semver-3.x at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/renovate/semver-3.x)
-- [Matthias Lohr opened merge request !10: Update ghcr.io/osscontainertools/kaniko Docker tag to v1.29.3 at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/merge_requests/10)
-- [Matthias Lohr pushed new project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/3f50f186dbc45e0166dab68480a6584f2577cfc3)
+- [Matthias Lohr deleted project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
+- [Matthias Lohr accepted merge request !10: Update ghcr.io/osscontainertools/kaniko Docker tag to v1.29.3 at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/merge_requests/10)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/compare/ec90262b04216b2ede155dc5c3f28b823adfb20f...900e0c17a45a3d92ed16bdc2c0a820d93ac7b1f3)
+- [Matthias Lohr deleted project branch renovate/semver-3.x at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/renovate/semver-3.x)
+- [Matthias Lohr accepted merge request !23: Update dependency semver to v3.2.1 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/merge_requests/23)
 <!-- GITLAB:END -->
 
 <details>
