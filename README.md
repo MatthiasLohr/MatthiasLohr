@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch renovate/redis-28.x at Matthias Lohr / paperless-ngx Helm Chart](https://gitlab.com/MatthiasLohr/paperless-ngx-helm-chart/-/commit/0e294bff760c2462458fab8d16b47c0f9938358a)
-- [Matthias Lohr opened merge request !6: Update certbot/certbot Docker tag to v5.11.0 at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/merge_requests/6)
-- [Matthias Lohr pushed new project branch renovate/certbot-certbot-5.x at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/commits/renovate/certbot-certbot-5.x)
-- [Matthias Lohr deleted project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
-- [Matthias Lohr accepted merge request !10: Update ghcr.io/osscontainertools/kaniko Docker tag to v1.29.3 at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/merge_requests/10)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / SimpleWebApp Helm Chart](https://gitlab.com/MatthiasLohr/simplewebapp-helm-chart/-/commit/0a7223a0512e6d5ee529b80af69448265d49e617)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commit/bad5a6ea22eccda0d3b33ba8162fea1517f260c5)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / paperless-ngx Helm Chart](https://gitlab.com/MatthiasLohr/paperless-ngx-helm-chart/-/commit/87850923d1e3dc168686fea23c6bbbf2501f1e34)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/22ed5a0ac606e51a05469739b198224ed451b9c2)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Helm Charts](https://gitlab.com/MatthiasLohr/helm-charts/-/commit/96cd3137ce272df862a6b632650b73335d1fefe0)
 <!-- GITLAB:END -->
 
 <details>
