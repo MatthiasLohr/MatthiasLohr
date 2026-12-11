@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / SimpleWebApp Helm Chart](https://gitlab.com/MatthiasLohr/simplewebapp-helm-chart/-/commit/0a7223a0512e6d5ee529b80af69448265d49e617)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commit/bad5a6ea22eccda0d3b33ba8162fea1517f260c5)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / paperless-ngx Helm Chart](https://gitlab.com/MatthiasLohr/paperless-ngx-helm-chart/-/commit/87850923d1e3dc168686fea23c6bbbf2501f1e34)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/22ed5a0ac606e51a05469739b198224ed451b9c2)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Helm Charts](https://gitlab.com/MatthiasLohr/helm-charts/-/commit/96cd3137ce272df862a6b632650b73335d1fefe0)
+- [Matthias Lohr deleted project branch renovate/gradle-9.x at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/commits/renovate/gradle-9.x)
+- [Matthias Lohr accepted merge request !19: Update Gradle to v9.9.4 at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/merge_requests/19)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/compare/708746ed36a0b27617265223bacb98816c8d0185...85c1e8bcf6be1bc374db87b45523f64672d3b1ab)
+- [Matthias Lohr pushed new project branch renovate/gradle-9.x at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/commits/renovate/gradle-9.x)
+- [Matthias Lohr opened merge request !19: Update Gradle to v9.9.4 at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/merge_requests/19)
 <!-- GITLAB:END -->
 
 <details>
