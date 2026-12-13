@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/gradle-9.x at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/commits/renovate/gradle-9.x)
-- [Matthias Lohr accepted merge request !19: Update Gradle to v9.9.4 at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/merge_requests/19)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/compare/708746ed36a0b27617265223bacb98816c8d0185...85c1e8bcf6be1bc374db87b45523f64672d3b1ab)
-- [Matthias Lohr pushed new project branch renovate/gradle-9.x at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/commits/renovate/gradle-9.x)
-- [Matthias Lohr opened merge request !19: Update Gradle to v9.9.4 at Matthias Lohr / AOM Starter](https://gitlab.com/MatthiasLohr/aomstarter/-/merge_requests/19)
+- [Matthias Lohr pushed new project tag fw/v1.3.1 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.3.1)
+- [Matthias Lohr deleted project tag fw/v1.3.1 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.3.1)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/07f99b8d1209882bd0476ac101fef18c9b412301)
+- [Matthias Lohr pushed new project tag fw/v1.3.1 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.3.1)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/8640e0ca385e2d42518546477f3ba0392e29c146)
 <!-- GITLAB:END -->
 
 <details>
