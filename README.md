@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed new project tag v1.82.0 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/v1.82.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/f7e95cd6e189c646e0ede2eca098cf2aa0bdefda)
-- [Matthias Lohr pushed new project tag fw/v1.3.1 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.3.1)
-- [Matthias Lohr deleted project tag fw/v1.3.1 at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commits/fw/v1.3.1)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall Digital](https://gitlab.com/MatthiasLohr/aurawall-digital/-/commit/07f99b8d1209882bd0476ac101fef18c9b412301)
+- [Matthias Lohr deleted project branch renovate/certbot-certbot-5.x at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/commits/renovate/certbot-certbot-5.x)
+- [Matthias Lohr accepted merge request !8: Update certbot/certbot Docker tag to v5.12.0 at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/merge_requests/8)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/compare/ef59d8fc868aa90fabc643f283954094cdca18f7...d771bd63de8d77c8e72322fccd865db1bd0f78ba)
+- [Matthias Lohr opened merge request !8: Update certbot/certbot Docker tag to v5.12.0 at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/merge_requests/8)
+- [Matthias Lohr pushed new project branch renovate/certbot-certbot-5.x at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/commits/renovate/certbot-certbot-5.x)
 <!-- GITLAB:END -->
 
 <details>
