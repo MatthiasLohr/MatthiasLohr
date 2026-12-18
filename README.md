@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr opened merge request !24: Update dependency semver to v3.2.2 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/merge_requests/24)
-- [Matthias Lohr pushed new project branch renovate/semver-3.x at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/renovate/semver-3.x)
-- [Matthias Lohr pushed new project tag v1.83.0 at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commits/v1.83.0)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / GitLab Agent Permissioned Helm Chart](https://gitlab.com/MatthiasLohr/gitlab-agent-permissioned-helm-chart/-/commit/56e4142ee5ae99171d1154d3b500103eb312a286)
-- [Matthias Lohr deleted project branch renovate/certbot-certbot-5.x at Matthias Lohr / Ansible Collection Leisure](https://gitlab.com/MatthiasLohr/ansible-collection-leisure/-/commits/renovate/certbot-certbot-5.x)
+- [Matthias Lohr deleted project branch renovate/python-3.x at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/commits/renovate/python-3.x)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/compare/878615f26673a0617cda2c8e85b278b7ae4a8105...aae8d71cf951a20edf7f6fa5cf3ede9abc025f17)
+- [Matthias Lohr accepted merge request !3: Update python Docker tag to v3.15 at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/merge_requests/3)
+- [Matthias Lohr pushed to project branch renovate/python-3.x at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/commit/297969edd97abea6a18c730e9ad8ebd4fa42f939)
+- [Matthias Lohr pushed to project branch renovate/python-3.x at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/commit/bd22d8d463b8cfd193825576da10b1c7c440897f)
 <!-- GITLAB:END -->
 
 <details>
