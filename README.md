@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/python-3.x at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/commits/renovate/python-3.x)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/compare/878615f26673a0617cda2c8e85b278b7ae4a8105...aae8d71cf951a20edf7f6fa5cf3ede9abc025f17)
-- [Matthias Lohr accepted merge request !3: Update python Docker tag to v3.15 at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/merge_requests/3)
-- [Matthias Lohr pushed to project branch renovate/python-3.x at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/commit/297969edd97abea6a18c730e9ad8ebd4fa42f939)
-- [Matthias Lohr pushed to project branch renovate/python-3.x at Matthias Lohr / AuraWall](https://gitlab.com/MatthiasLohr/aurawall/-/commit/bd22d8d463b8cfd193825576da10b1c7c440897f)
+- [Matthias Lohr deleted project branch renovate/kubernetes.core-7.x at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/commits/renovate/kubernetes.core-7.x)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/compare/c16af92f015e59b918765ef8259d52daa126956b...03636330e9781ee7d44f5e6eb2d6f93530118b68)
+- [Matthias Lohr accepted merge request !1: Update dependency kubernetes.core to v7 at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/merge_requests/1)
+- [Matthias Lohr pushed to project branch renovate/kubernetes.core-7.x at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/compare/b1e741e99b51d9dbe718e5a3cb23bae192edab30...759927402edea372b2c97d6ee2e5339d2758b752)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/commit/c16af92f015e59b918765ef8259d52daa126956b)
 <!-- GITLAB:END -->
 
 <details>
