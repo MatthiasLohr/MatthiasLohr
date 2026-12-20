@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/kubernetes.core-7.x at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/commits/renovate/kubernetes.core-7.x)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/compare/c16af92f015e59b918765ef8259d52daa126956b...03636330e9781ee7d44f5e6eb2d6f93530118b68)
-- [Matthias Lohr accepted merge request !1: Update dependency kubernetes.core to v7 at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/merge_requests/1)
-- [Matthias Lohr pushed to project branch renovate/kubernetes.core-7.x at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/compare/b1e741e99b51d9dbe718e5a3cb23bae192edab30...759927402edea372b2c97d6ee2e5339d2758b752)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Kubernetes](https://gitlab.com/MatthiasLohr/ansible-collection-kubernetes/-/commit/c16af92f015e59b918765ef8259d52daa126956b)
+- [Matthias Lohr pushed new project branch e2e-deployment-tests at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/e2e-deployment-tests)
+- [Matthias Lohr deleted project branch renovate/pre-commit-pre-commit-hooks-6.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/pre-commit-pre-commit-hooks-6.x)
+- [Matthias Lohr accepted merge request !13: Update pre-commit hook pre-commit/pre-commit-hooks to v6 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/13)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/compare/77a9935f9ed300bbc3b32dec7d631fa91039323c...ebdda5b8432d5f09092a79338dfc96a15be51d5d)
+- [Matthias Lohr deleted project branch renovate/ansible-ansible-lint-26.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/ansible-ansible-lint-26.x)
 <!-- GITLAB:END -->
 
 <details>
