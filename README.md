@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
+- [Matthias Lohr opened merge request !16: Update pre-commit hook pre-commit/mirrors-mypy to v2.5.0 at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/merge_requests/16)
+- [Matthias Lohr pushed new project branch renovate/pre-commit-mirrors-mypy-2.x at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/commits/renovate/pre-commit-mirrors-mypy-2.x)
 - [Matthias Lohr pushed new project branch e2e-deployment-tests at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/e2e-deployment-tests)
 - [Matthias Lohr deleted project branch renovate/pre-commit-pre-commit-hooks-6.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/pre-commit-pre-commit-hooks-6.x)
 - [Matthias Lohr accepted merge request !13: Update pre-commit hook pre-commit/pre-commit-hooks to v6 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/13)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/compare/77a9935f9ed300bbc3b32dec7d631fa91039323c...ebdda5b8432d5f09092a79338dfc96a15be51d5d)
-- [Matthias Lohr deleted project branch renovate/ansible-ansible-lint-26.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/ansible-ansible-lint-26.x)
 <!-- GITLAB:END -->
 
 <details>
