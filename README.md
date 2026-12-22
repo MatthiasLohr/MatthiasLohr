@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr opened merge request !16: Update pre-commit hook pre-commit/mirrors-mypy to v2.5.0 at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/merge_requests/16)
-- [Matthias Lohr pushed new project branch renovate/pre-commit-mirrors-mypy-2.x at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/commits/renovate/pre-commit-mirrors-mypy-2.x)
-- [Matthias Lohr pushed new project branch e2e-deployment-tests at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/commits/e2e-deployment-tests)
-- [Matthias Lohr deleted project branch renovate/pre-commit-pre-commit-hooks-6.x at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/commits/renovate/pre-commit-pre-commit-hooks-6.x)
-- [Matthias Lohr accepted merge request !13: Update pre-commit hook pre-commit/pre-commit-hooks to v6 at Matthias Lohr / Ansible Collection Hetzner](https://gitlab.com/MatthiasLohr/ansible-collection-hetzner/-/merge_requests/13)
+- [Matthias Lohr pushed to project branch feature/ingress-hosts at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/compare/d118cdf9d3a9778dd2ff460b03cd8e3861b9ddc7...e8a2939f7b51001346adf33829c7e6a38c363bbc)
+- [Matthias Lohr deleted project branch renovate/pre-commit-mirrors-mypy-2.x at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/commits/renovate/pre-commit-mirrors-mypy-2.x)
+- [Matthias Lohr accepted merge request !16: Update pre-commit hook pre-commit/mirrors-mypy to v2.5.0 at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/merge_requests/16)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/compare/3591c8d0b0ee78d90d080d500d237a9029a86e03...9e5c13df80880bfd6b95e58dbd17b7079fe0e9d8)
+- [Matthias Lohr deleted project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
 <!-- GITLAB:END -->
 
 <details>
