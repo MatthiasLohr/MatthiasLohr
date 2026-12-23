@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch feature/ingress-hosts at Matthias Lohr / Roundcube Helm Chart](https://gitlab.com/MatthiasLohr/roundcube-helm-chart/-/compare/d118cdf9d3a9778dd2ff460b03cd8e3861b9ddc7...e8a2939f7b51001346adf33829c7e6a38c363bbc)
-- [Matthias Lohr deleted project branch renovate/pre-commit-mirrors-mypy-2.x at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/commits/renovate/pre-commit-mirrors-mypy-2.x)
-- [Matthias Lohr accepted merge request !16: Update pre-commit hook pre-commit/mirrors-mypy to v2.5.0 at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/merge_requests/16)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / Helm Sign](https://gitlab.com/MatthiasLohr/helm-sign/-/compare/3591c8d0b0ee78d90d080d500d237a9029a86e03...9e5c13df80880bfd6b95e58dbd17b7079fe0e9d8)
-- [Matthias Lohr deleted project branch renovate/ghcr.io-osscontainertools-kaniko-1.x at Matthias Lohr / pg\_basebackup restore](https://gitlab.com/MatthiasLohr/pg-basebackup-restore/-/commits/renovate/ghcr.io-osscontainertools-kaniko-1.x)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commit/277af3e30076057cc29daa96875a318f9b95f97e)
+- [Matthias Lohr deleted project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/2e82ab814fddceb953fe60b8dd057af331e93713...df3bfb4bf79c6899220d0fa9b5ad3e277704d0d6)
+- [Matthias Lohr accepted merge request !17: Update dependency phpunit/phpunit to v13.5.5 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/17)
+- [Matthias Lohr opened merge request !17: Update dependency phpunit/phpunit to v13.5.5 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/17)
 <!-- GITLAB:END -->
 
 <details>
