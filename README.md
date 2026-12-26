@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commit/277af3e30076057cc29daa96875a318f9b95f97e)
 - [Matthias Lohr deleted project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/2e82ab814fddceb953fe60b8dd057af331e93713...df3bfb4bf79c6899220d0fa9b5ad3e277704d0d6)
-- [Matthias Lohr accepted merge request !17: Update dependency phpunit/phpunit to v13.5.5 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/17)
-- [Matthias Lohr opened merge request !17: Update dependency phpunit/phpunit to v13.5.5 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/17)
+- [Matthias Lohr accepted merge request !18: Update dependency phpunit/phpunit to v13.5.6 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/18)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/277af3e30076057cc29daa96875a318f9b95f97e...dbde96b2f8e19928bd6128165219ea8c2a992f3a)
+- [Matthias Lohr opened merge request !18: Update dependency phpunit/phpunit to v13.5.6 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/18)
+- [Matthias Lohr pushed new project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
 <!-- GITLAB:END -->
 
 <details>
