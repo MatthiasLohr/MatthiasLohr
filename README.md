@@ -167,9 +167,9 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 
 <!-- GITLAB:START -->
 - [Matthias Lohr deleted project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
-- [Matthias Lohr accepted merge request !18: Update dependency phpunit/phpunit to v13.5.6 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/18)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/277af3e30076057cc29daa96875a318f9b95f97e...dbde96b2f8e19928bd6128165219ea8c2a992f3a)
-- [Matthias Lohr opened merge request !18: Update dependency phpunit/phpunit to v13.5.6 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/18)
+- [Matthias Lohr accepted merge request !19: Update dependency phpunit/phpunit to v13.5.7 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/19)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/dbde96b2f8e19928bd6128165219ea8c2a992f3a...a23ca6aa0602fb5788c62ef39bfa41ef559ccf45)
+- [Matthias Lohr opened merge request !19: Update dependency phpunit/phpunit to v13.5.7 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/19)
 - [Matthias Lohr pushed new project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
 <!-- GITLAB:END -->
 
