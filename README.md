@@ -166,11 +166,11 @@ Beyond building, I share what I know — through workshops, mentoring and talks.
 ### 🦊 Recent GitLab activity
 
 <!-- GITLAB:START -->
-- [Matthias Lohr deleted project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
-- [Matthias Lohr accepted merge request !19: Update dependency phpunit/phpunit to v13.5.7 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/19)
-- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/dbde96b2f8e19928bd6128165219ea8c2a992f3a...a23ca6aa0602fb5788c62ef39bfa41ef559ccf45)
-- [Matthias Lohr opened merge request !19: Update dependency phpunit/phpunit to v13.5.7 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/19)
-- [Matthias Lohr pushed new project branch renovate/phpunit-phpunit-13.x-lockfile at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/renovate/phpunit-phpunit-13.x-lockfile)
+- [Matthias Lohr pushed new project tag v1.5.0 at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commits/v1.5.0)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/commit/83ad23485f9764a346076ccd1d1c9f2ed6db78da)
+- [Matthias Lohr closed issue #9: Treat missing value as requesting a link to the current page at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/issues/9)
+- [Matthias Lohr pushed to project branch main at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/compare/a23ca6aa0602fb5788c62ef39bfa41ef559ccf45...80ee1d608ee7c6a8d744c2ac004135b21e674327)
+- [Matthias Lohr accepted merge request !2: Feature/default value at Matthias Lohr / DokuWiki Barcodes](https://gitlab.com/MatthiasLohr/dokuwiki-barcodes/-/merge_requests/2)
 <!-- GITLAB:END -->
 
 <details>
